@@ -10,7 +10,7 @@ class ApiService {
   // URL di bawah adalah contoh dari modul; datanya berisi koordinat acak,
   // jadi marker bisa muncul jauh dari Indonesia.
   static const String _baseUrl =
-      'https://69089e042d902d0651b114ba.mockapi.io/api/v1/locations';
+      'https://6b1ed51d7933f61bef1c383a.mockapi.io/mapsapi/v1/locations';
 
   // GET: ambil daftar tempat makan
   Future<List<LocationModel>> getLocations() async {
